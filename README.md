@@ -13,7 +13,7 @@ A single-page audio visualizer built with HTML, CSS, JavaScript and the Web Audi
 ## How to run
  
 1. Download or clone this repository.
-2. Open `golden-brown-wave.html` in a modern browser such as Chrome, Edge or Firefox.
+2. Open `index.html` in a modern browser such as Chrome, Edge or Firefox.
  
 No installation or server is needed.
  
